@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Easy Recipes</string>
+    <string name="tvTitle">Strawberry Sorbet Recipe</string>
+    <string name="description">Recipe Image of Strawberry Sorbet</string>
+    <string name="btRecipe">View Recipe</string>
+    <string name="tvMix">Proccess until smooth in the blender. Freeze for 8 hours in a covered container.</string>
+</resources>

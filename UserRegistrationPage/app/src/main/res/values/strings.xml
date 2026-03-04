@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">User Registration Page</string>
+    <string name="tV_Title">Sign Up</string>
+    <string name="username">Username</string>
+    <string name="email">Email</string>
+    <string name="re_pass">Re-Type Password</string>
+    <string name="addy">Address</string>
+    <string name="tV_Success">success</string>
+    <string name="rbmale">Male</string>
+    <string name="rbFemale">Female</string>
+    <string name="signupbtn">REGISTER</string>
+</resources>
